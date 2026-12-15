@@ -6,9 +6,7 @@ Smart Coach AI is a decision support assistant designed to help youth soccer coa
 
 ## Why I Created Smart Coach
 
-As a youth soccer coach myself, I know how much time can go into planning a practice. Finding activities that are age appropriate, keep players engaged, and work with the number of players and coaches available can be challenging.
-
-I wanted to create something that could simplify that process while still allowing coaches to use their own knowledge and experience when making decisions.
+The idea for Smart Coach came from my own experience coaching youth soccer. I currently coach a U8 team with 17 players and three coaches, and although all of the players fall within the same age group, their skill levels vary quite a bit. One of the challenges I face when planning practices is finding activities that will benefit the players who are still learning the basics while keeping the more experienced players challenged and engaged. I originally created Smart Coach to help with practice planning, but for the second phase of this project I wanted to expand on its ability to help coaches make decisions. There are plenty of soccer drills available online, but knowing which ones would be most beneficial for your team and why is where I felt Smart Coach could be particularly useful.
 
 ## How It Works
 
@@ -68,14 +66,6 @@ python SmartCoachAI.py
 
 Since I built Smart Coach using Microsoft Foundry, access to the Azure project is required to run the program. My Azure credentials and the original coaching documents are not included in this repository.
 
-## Limitations
+## Limitations and Possible Improvements
+Even after 28 revisions to my instructions, I still ran into a few issues. I could ask Smart Coach the same question twice and get two different recommendations. At one point I was looking through the sources it provided for my U8 team and noticed one of them was intended for U13 players. In hindsight, I probably should have separated some of the documents by age group before uploading them. One thing I would love to add to Smart Coach is the ability to follow a team throughout an entire season. Right now, I have to reintroduce my team every time I start a new conversation. It would be nice to come home after a game, discuss how the kids played and have Smart Coach make suggestions for our next practice based on our progress throughout the season.
 
-One thing I noticed while testing Smart Coach was that asking the same question more than once didn't always result in the same recommendation. I also noticed that the agent would occasionally reference drills intended for older players when asked about younger age groups.
-
-As a coach, I also know that a practice rarely goes exactly as planned. Players show up late, someone forgets their soccer ball, or an activity that sounded great on paper just isn't working. Smart Coach can help with the planning and decision-making process, but there will always be situations where a coach needs to rely on their own experience and judgment.
-
-## Future Improvements
-
-I'd like to continue adding coaching resources for different age groups and improve how Smart Coach selects activities based on player age and ability.
-
-One feature I would personally love to add is the ability to save previous practice plans and track which drills have already been used. This would allow coaches to build on skills from previous weeks and introduce new activities without having to start from scratch every time they plan a practice.
